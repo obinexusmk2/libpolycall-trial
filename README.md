@@ -60,6 +60,10 @@ libpolycall consists of:
 ```bash
 # Required packages
 sudo apt-get install build-essential cmake libssl-dev make
+sudo apt update
+sudo apt install libssl-dev
+make clean
+make
 ```
 
 ### Build Steps
